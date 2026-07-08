@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="cn.iocoder.yudao.module.supplier.dal.mysql.service.ServiceProvidedMapper">
+    <resultMap id="BaseResultMap" type="cn.iocoder.yudao.module.supplier.dal.dataobject.service.ServiceProvidedDO">
+        <id column="id" jdbcType="BIGINT" property="id"/>
+        <result column="supplier_id" jdbcType="BIGINT" property="supplierId"/>
+        <result column="service_name" jdbcType="VARCHAR" property="serviceName"/>
+        <result column="brand" jdbcType="VARCHAR" property="brand"/>
+        <result column="required_certificates" jdbcType="VARCHAR" property="requiredCertificates"/>
+        <result column="origin_manufacturer" jdbcType="VARCHAR" property="originManufacturer"/>
+        <result column="annual_production_scale" jdbcType="VARCHAR" property="annualProductionScale"/>
+        <result column="service_cycle" jdbcType="VARCHAR" property="serviceCycle"/>
+        <result column="remarks" jdbcType="LONGVARCHAR" property="remarks"/>
+    </resultMap>
+    <sql id="Base_Column_List">
+        id, supplier_id, service_name, brand, required_certificates, origin_manufacturer,
+        annual_production_scale, service_cycle, remarks
+    </sql>
+</mapper>

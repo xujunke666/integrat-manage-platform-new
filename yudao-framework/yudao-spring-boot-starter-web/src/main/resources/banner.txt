@@ -1,0 +1,17 @@
+${AnsiColor.BRIGHT_BLUE}
+           ______  __      __       ______   __   _   _       __  __       _____    _____
+          / ____/ / /     /  |     / ____/  / / .'.' | |     / / /  |     / _   |  / ___/
+         / /___  / /     / L |    / /      / /-'.'   | | _  / / / L |    / /_) /  / /__
+        /___  / / /     / _  |   / /      / _  |     | |/ |/ / / _  |   / _  ,'  / ___/
+   __  ____/ / / /___  / / | |  / /____  / / | |     |  /|  / / / | |  / / | |  / /__
+  / / /_____/ /_____/ /_/  |_| /______/ /_/  |_|     |_/ |_/ /_/  |_| /_/  |_| /____/
+ / /_________________________________________________________
+/___________________________________________________________/   L   I   N   U   X
+${AnsiColor.BRIGHT_GREEN}
+:: Application Name ::    ${spring.application.name}
+:: Spring Boot      ::    v${spring-boot.version}
+:: Server IP        ::    ${server.address:127.0.0.1}
+:: Server Port      ::    ${server.port}
+:: Context Path     ::    ${server.servlet.context-path:/}
+
+${AnsiColor.DEFAULT}

@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="cn.iocoder.yudao.module.qualitysafety.dal.mysql.projectInformationFill.SpecialEquipmentManagementMapper">
+    <resultMap id="BaseResultMap"
+               type="cn.iocoder.yudao.module.qualitysafety.dal.dataobject.projectInformationFill.SpecialEquipmentManagementDO">
+        <!--@mbg.generated-->
+        <!--@Table special_equipment_management-->
+        <id column="id" jdbcType="BIGINT" property="id"/>
+        <result column="project_information_fill_id" jdbcType="BIGINT" property="projectInformationFillId"/>
+        <result column="equipment_name_type" jdbcType="VARCHAR" property="equipmentNameType"/>
+        <result column="inspection_certificate_number" jdbcType="VARCHAR" property="inspectionCertificateNumber"/>
+        <result column="record_number" jdbcType="LONGVARCHAR" property="recordNumber"/>
+        <result column="installation_removal_time" jdbcType="VARCHAR" property="installationRemovalTime"/>
+        <result column="procedure_handling_status" jdbcType="VARCHAR" property="procedureHandlingStatus"/>
+        <result column="installation_removal_unit" jdbcType="VARCHAR" property="installationRemovalUnit"/>
+        <result column="foundation_acceptance_status" jdbcType="VARCHAR" property="foundationAcceptanceStatus"/>
+        <result column="equipment_acceptance_status" jdbcType="VARCHAR" property="equipmentAcceptanceStatus"/>
+        <result column="maintenance_status" jdbcType="VARCHAR" property="maintenanceStatus"/>
+        <result column="usage_status" jdbcType="VARCHAR" property="usageStatus"/>
+    </resultMap>
+    <sql id="Base_Column_List">
+        <!--@mbg.generated-->
+        id,
+        project_information_fill_id,
+        equipment_name_type,
+        inspection_certificate_number,
+        record_number,
+        installation_removal_time,
+        procedure_handling_status,
+        installation_removal_unit,
+        foundation_acceptance_status,
+        equipment_acceptance_status,
+        maintenance_status,
+        usage_status
+    </sql>
+</mapper>

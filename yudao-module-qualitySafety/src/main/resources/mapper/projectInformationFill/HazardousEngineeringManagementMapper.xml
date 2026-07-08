@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="cn.iocoder.yudao.module.qualitysafety.dal.mysql.projectInformationFill.HazardousEngineeringManagementMapper">
+    <resultMap id="BaseResultMap"
+               type="cn.iocoder.yudao.module.qualitysafety.dal.dataobject.projectInformationFill.HazardousEngineeringManagementDO">
+        <!--@mbg.generated-->
+        <!--@Table hazardous_engineering_management-->
+        <id column="id" jdbcType="BIGINT" property="id"/>
+        <result column="project_information_fill_id" jdbcType="BIGINT" property="projectInformationFillId"/>
+        <result column="hazardous_engineering_name" jdbcType="VARCHAR" property="hazardousEngineeringName"/>
+        <result column="special_scheme_review_status" jdbcType="VARCHAR" property="specialSchemeReviewStatus"/>
+        <result column="is_large_scale_hazardous_engineering" jdbcType="LONGVARCHAR"
+                property="isLargeScaleHazardousEngineering"/>
+        <result column="expert_argumentation_status" jdbcType="VARCHAR" property="expertArgumentationStatus"/>
+        <result column="implementation_status" jdbcType="VARCHAR" property="implementationStatus"/>
+    </resultMap>
+    <sql id="Base_Column_List">
+        <!--@mbg.generated-->
+        id,
+        project_information_fill_id,
+        hazardous_engineering_name,
+        special_scheme_review_status,
+        is_large_scale_hazardous_engineering,
+        expert_argumentation_status,
+        implementation_status
+    </sql>
+</mapper>

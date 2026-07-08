@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="cn.iocoder.yudao.module.project.dal.mysql.project.projectStart.ProjectStartInfoMapper">
+    <select id="selectProjectStartInfoDetailById"
+            resultType="cn.iocoder.yudao.module.project.dal.dataobject.project.projectStart.ProjectStartInfoDo">
+        SELECT *
+        FROM project_start_info
+        WHERE id = #{id}
+        AND deleted = 0
+    </select>
+
+    <select id="selectProjectStartInfoDetailByBpmId"
+            resultType="cn.iocoder.yudao.module.project.dal.dataobject.project.projectStart.ProjectStartInfoDo">
+        SELECT *
+        FROM project_start_info
+        WHERE process_instance_id = #{processInstanceId}
+        AND deleted = 0
+    </select>
+
+    <select id="selectContractList"
+            resultType="cn.iocoder.yudao.module.project.controller.admin.project.vo.ProjectContractDetailVO">
+        SELECT id,
+        project_name AS projectName,
+        project_number AS projectNumber,
+        project_category AS projectCategory,
+        contract_amount AS amount,
+        contract_sign_time AS signDate,
+        contract_exec_end_time AS expireDate,
+        CASE
+        WHEN contract_exec_end_time > NOW() THEN '是'
+        ELSE '否'
+        END AS contractExirp
+        FROM contract_review_sign
+        WHERE project_number = #{projectNumber}
+        AND deleted = 0
+    </select>
+
+    <select id="selectContractListByContractNumber"
+            resultType="cn.iocoder.yudao.module.project.controller.admin.project.vo.ProjectContractDetailVO">
+        SELECT id,
+        contract_number AS contractNumber,
+        contract_name AS contractName,
+        contract_amount AS amount,
+        contract_sign_date AS signDate,
+        performance_deadline AS expireDate,
+        NULL AS undertaker,
+        NULL AS isOtherContract,
+        NULL AS mainContractInformation,
+        project_name AS projectNumber
+        FROM contract_summary
+        WHERE contract_number = #{contractNumber}
+        AND deleted = 0
+    </select>
+
+    <select id="selectSummaryList" resultType="java.util.Map">
+        SELECT contract_number AS contractNumber, archive_status AS status
+        FROM contract_summary
+        <where>
+            deleted = 0
+            <if test="contractNumbers != null and contractNumbers.size() != 0">
+                AND contract_number IN
+                <foreach collection="contractNumbers" item="contractNumber" open="(" separator="," close=")">
+                    #{contractNumber}
+                </foreach>
+            </if>
+        </where>
+    </select>
+</mapper>

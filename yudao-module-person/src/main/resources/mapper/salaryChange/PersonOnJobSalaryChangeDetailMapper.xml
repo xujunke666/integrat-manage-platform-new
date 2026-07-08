@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="cn.iocoder.yudao.module.person.dal.mysql.salaryChange.PersonOnJobSalaryChangeDetailMapper">
+    <resultMap id="BaseResultMap"
+               type="cn.iocoder.yudao.module.person.dal.dataobject.salaryChange.PersonOnJobSalaryChangeDetail">
+        <!--@mbg.generated-->
+        <!--@Table person_on_job_salary_change_detail-->
+        <id column="id" jdbcType="BIGINT" property="id"/>
+        <result column="person_on_job_salary_change_id" jdbcType="BIGINT" property="personOnJobSalaryChangeId"/>
+        <result column="department" jdbcType="VARCHAR" property="department"/>
+        <result column="name" jdbcType="VARCHAR" property="name"/>
+        <result column="id_card" jdbcType="VARCHAR" property="idCard"/>
+        <result column="change_type" jdbcType="VARCHAR" property="changeType"/>
+        <result column="before_change" jdbcType="VARCHAR" property="beforeChange"/>
+        <result column="after_change" jdbcType="VARCHAR" property="afterChange"/>
+        <result column="is_salary_changed" jdbcType="VARCHAR" property="isSalaryChanged"/>
+        <result column="before_Technical_salary" jdbcType="VARCHAR" property="beforeTechnicalSalary"/>
+        <result column="after_technical_salary" jdbcType="VARCHAR" property="afterTechnicalSalary"/>
+        <result column="change_time" jdbcType="VARCHAR" property="changeTime"/>
+        <result column="remark" jdbcType="LONGVARCHAR" property="remark"/>
+    </resultMap>
+    <sql id="Base_Column_List">
+        <!--@mbg.generated-->
+        id,
+        person_on_job_salary_change_id,
+        department,
+        `name`,
+        id_card,
+        change_type,
+        before_change,
+        after_change,
+        is_salary_changed,
+        before_Technical_salary,
+        after_technical_salary,
+        change_time,
+        remark
+    </sql>
+</mapper>

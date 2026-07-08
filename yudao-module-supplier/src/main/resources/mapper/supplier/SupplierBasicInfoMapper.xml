@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="cn.iocoder.yudao.module.supplier.dal.mysql.supplier.SupplierBasicInfoMapper">
+    <resultMap id="BaseResultMap" type="cn.iocoder.yudao.module.supplier.dal.dataobject.supplier.SupplierBasicInfoDO">
+        <id column="id" jdbcType="BIGINT" property="id"/>
+        <result column="company_name" jdbcType="VARCHAR" property="companyName"/>
+        <result column="previous_name" jdbcType="VARCHAR" property="previousName"/>
+        <result column="company_nature" jdbcType="VARCHAR" property="companyNature"/>
+        <result column="province" jdbcType="VARCHAR" property="province"/>
+        <result column="unified_social_credit_code" jdbcType="VARCHAR" property="unifiedSocialCreditCode"/>
+        <result column="business_license_no" jdbcType="VARCHAR" property="businessLicenseNo"/>
+        <result column="taxpayer_id" jdbcType="VARCHAR" property="taxpayerId"/>
+        <result column="company_type" jdbcType="VARCHAR" property="companyType"/>
+        <result column="registered_capital" jdbcType="VARCHAR" property="registeredCapital"/>
+        <result column="paid_in_capital" jdbcType="VARCHAR" property="paidInCapital"/>
+        <result column="legal_representative" jdbcType="VARCHAR" property="legalRepresentative"/>
+        <result column="legal_representative_id" jdbcType="VARCHAR" property="legalRepresentativeId"/>
+        <result column="establishment_date" jdbcType="DATE" property="establishmentDate"/>
+        <result column="registration_status" jdbcType="VARCHAR" property="registrationStatus"/>
+        <result column="business_term" jdbcType="VARCHAR" property="businessTerm"/>
+        <result column="registered_address" jdbcType="VARCHAR" property="registeredAddress"/>
+        <result column="registered_address_zip" jdbcType="VARCHAR" property="registeredAddressZip"/>
+        <result column="business_address" jdbcType="VARCHAR" property="businessAddress"/>
+        <result column="business_address_zip" jdbcType="VARCHAR" property="businessAddressZip"/>
+        <result column="business_scope" jdbcType="LONGVARCHAR" property="businessScope"/>
+        <result column="bank_name" jdbcType="VARCHAR" property="bankName"/>
+        <result column="bank_credit_rating" jdbcType="VARCHAR" property="bankCreditRating"/>
+        <result column="bank_code" jdbcType="VARCHAR" property="bankCode"/>
+        <result column="bank_account" jdbcType="VARCHAR" property="bankAccount"/>
+        <result column="business_scale" jdbcType="VARCHAR" property="businessScale"/>
+        <result column="main_business" jdbcType="VARCHAR" property="mainBusiness"/>
+        <result column="total_employees" jdbcType="VARCHAR" property="totalEmployees"/>
+        <result column="management_employees" jdbcType="VARCHAR" property="managementEmployees"/>
+        <result column="technical_employees" jdbcType="VARCHAR" property="technicalEmployees"/>
+        <result column="company_phone" jdbcType="VARCHAR" property="companyPhone"/>
+        <result column="fax" jdbcType="VARCHAR" property="fax"/>
+        <result column="website" jdbcType="VARCHAR" property="website"/>
+        <result column="credit_enterprise_info" jdbcType="LONGVARCHAR" property="creditEnterpriseInfo"/>
+        <result column="company_profile" jdbcType="LONGVARCHAR" property="companyProfile"/>
+        <result column="business_category" jdbcType="VARCHAR" property="businessCategory"/>
+        <result column="create_time" jdbcType="DATE" property="createTime"/>
+        <result column="update_time" jdbcType="DATE" property="updateTime"/>
+        <result column="user_id" jdbcType="BIGINT" property="userId"/>
+        <result column="creator" jdbcType="VARCHAR" property="creator"/>
+        <result column="updater" jdbcType="VARCHAR" property="updater"/>
+        <result column="dept_id" jdbcType="BIGINT" property="deptId"/>
+        <result column="deleted" jdbcType="TINYINT" property="deleted"/>
+        <result column="contract_number" jdbcType="VARCHAR" property="contractNumber"/>
+    </resultMap>
+    <sql id="Base_Column_List">
+        id, company_name, previous_name, company_nature, province, unified_social_credit_code, business_license_no,
+        taxpayer_id, company_type, registered_capital, paid_in_capital, legal_representative, legal_representative_id,
+        establishment_date, registration_status, business_term, registered_address, registered_address_zip,
+        business_address, business_address_zip, business_scope, bank_name, bank_credit_rating, bank_code,
+        bank_account, business_scale, main_business, total_employees, management_employees, technical_employees,
+        company_phone, fax, website, credit_enterprise_info, company_profile, business_category, create_time,
+        update_time, user_id, creator, updater, dept_id, deleted, contract_number
+    </sql>
+</mapper>

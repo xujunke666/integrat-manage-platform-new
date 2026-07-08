@@ -1,0 +1,104 @@
+package cn.iocoder.yudao.module.contract.controller.admin.reviewResearch.vo;
+
+import cn.idev.excel.annotation.ExcelIgnoreUnannotated;
+import cn.idev.excel.annotation.ExcelProperty;
+import com.fasterxml.jackson.annotation.JsonFormat;
+import io.swagger.v3.oas.annotations.media.Schema;
+import lombok.Data;
+
+import java.time.LocalDateTime;
+
+@Schema(description = "管理后台 - 项目要求确定与评审表（科研） Response VO")
+@Data
+@ExcelIgnoreUnannotated
+public class ReviewResearchRespVO {
+
+    @Schema(description = "主键ID", requiredMode = Schema.RequiredMode.REQUIRED, example = "13743")
+    @ExcelProperty("主键ID")
+    private Long id;
+
+    @Schema(description = "项目名称", example = "李四")
+    @ExcelProperty("项目名称")
+    private String projectName;
+
+    @Schema(description = "项目编号")
+    @ExcelProperty("项目编号")
+    private String projectNumber;
+
+    @Schema(description = "委托单位")
+    @ExcelProperty("委托单位")
+    private String clientOrganization;
+
+    @Schema(description = "联系人id")
+    private String contactPersonId;
+
+    @Schema(description = "联系人名字")
+    @ExcelProperty("联系人名字")
+    private String contactPersonName;
+
+    @Schema(description = "联系人电话")
+    @ExcelProperty("联系人（电话）")
+    private String contactPersonPhone;
+
+    @Schema(description = "项目金额（万元）")
+    @ExcelProperty("项目金额（万元）")
+    private String projectAmount;
+
+    @Schema(description = "项目负责人id")
+//    @ExcelProperty("项目负责人（及电话）")
+    private String projectLeaderId;
+
+    @Schema(description = "项目负责人名称")
+    @ExcelProperty("项目负责人名称")
+    private String projectLeaderName;
+
+    @Schema(description = "项目负责人部门")
+    @ExcelProperty("项目负责人部门")
+    private String projectLeaderDept;
+
+    @Schema(description = "工作内容")
+    @ExcelProperty("工作内容")
+    private String workContent;
+
+    @Schema(description = "工作要求")
+    @ExcelProperty("工作要求")
+    private String jobRequirements;
+
+    @Schema(description = "拟投入资源")
+    @ExcelProperty("拟投入资源")
+    private String proposedInvestmentResources;
+
+    @Schema(description = "计划服务期限")
+    @ExcelProperty("计划服务期限")
+    private String planServiceDuration;
+
+    @Schema(description = "风险分析")
+    @ExcelProperty("风险分析")
+    private String riskAnalysis;
+
+    @Schema(description = "申报单位")
+    @ExcelProperty("申报单位")
+    private String declaringUnit;
+
+    @Schema(description = "经办人")
+    @ExcelProperty("经办人")
+    private String handler;
+
+    @Schema(description = "申报日期")
+    @ExcelProperty("申报日期")
+    @JsonFormat(pattern = "yyyy-MM-dd", timezone = "GMT+8")
+    private String declarationDate;
+
+    @Schema(description = "流程实例的编号", example = "8050")
+    @ExcelProperty("流程实例的编号")
+    private String processInstanceId;
+
+    @Schema(description = "审批状态", example = "2")
+    @ExcelProperty("审批状态")
+    private Integer status;
+
+    @Schema(description = "用户id", example = "29881")
+    @ExcelProperty("用户id")
+    private Long userId;
+
+}

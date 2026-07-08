@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="cn.iocoder.yudao.module.qualitysafety.dal.mysql.projectInformationFill.ProjectProgressInfoMapper">
+    <resultMap id="BaseResultMap"
+               type="cn.iocoder.yudao.module.qualitysafety.dal.dataobject.projectInformationFill.ProjectProgressInfoDO">
+        <!--@mbg.generated-->
+        <!--@Table project_progress_info-->
+        <id column="id" jdbcType="BIGINT" property="id"/>
+        <result column="project_information_fill_id" jdbcType="BIGINT" property="projectInformationFillId"/>
+        <result column="year" jdbcType="VARCHAR" property="year"/>
+        <result column="quarter" jdbcType="VARCHAR" property="quarter"/>
+        <result column="construction_situation" jdbcType="LONGVARCHAR" property="constructionSituation"/>
+        <result column="quarter_progress_rate" jdbcType="VARCHAR" property="quarterProgressRate"/>
+        <result column="total_progress_rate" jdbcType="VARCHAR" property="totalProgressRate"/>
+        <result column="is_behind_schedule" jdbcType="VARCHAR" property="isBehindSchedule"/>
+        <result column="completion_date" jdbcType="VARCHAR" property="completionDate"/>
+        <result column="completion_acceptance_date" jdbcType="VARCHAR" property="completionAcceptanceDate"/>
+    </resultMap>
+    <sql id="Base_Column_List">
+        <!--@mbg.generated-->
+        id,
+        project_information_fill_id,
+        `year`,
+        quarter,
+        construction_situation,
+        quarter_progress_rate,
+        total_progress_rate,
+        is_behind_schedule,
+        completion_date,
+        completion_acceptance_date
+    </sql>
+</mapper>

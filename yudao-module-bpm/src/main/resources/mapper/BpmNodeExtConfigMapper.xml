@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="cn.iocoder.yudao.module.bpm.dal.mysql.nodeconfiguration.BpmNodeExtConfigMapper">
+  <resultMap id="BaseResultMap" type="cn.iocoder.yudao.module.bpm.dal.dataobject.nodeconfiguration.BpmNodeExtConfigDO">
+    <!--@mbg.generated-->
+    <!--@Table integrat-manage-platform-new.bpm_node_ext_config-->
+    <id column="id" jdbcType="BIGINT" property="id" />
+    <result column="process_def_key" jdbcType="VARCHAR" property="processDefKey" />
+    <result column="task_def_key" jdbcType="VARCHAR" property="taskDefKey" />
+    <result column="node_name" jdbcType="VARCHAR" property="nodeName" />
+    <result column="is_editable" jdbcType="BOOLEAN" property="isEditable" />
+    <result column="sign_enabled" jdbcType="BOOLEAN" property="signEnabled" />
+    <result column="sign_order" jdbcType="INTEGER" property="signOrder" />
+    <result column="sign_print_name" jdbcType="VARCHAR" property="signPrintName" />
+    <result column="form_enabled" jdbcType="BOOLEAN" property="formEnabled" />
+    <result column="form_id" jdbcType="BIGINT" property="formId" />
+    <result column="form_conf" jdbcType="VARCHAR" property="formConf" />
+    <result column="form_fields" jdbcType="VARCHAR" property="formFields" />
+    <result column="business_table_name" jdbcType="VARCHAR" property="businessTableName" />
+    <result column="creator" jdbcType="VARCHAR" property="creator" />
+    <result column="create_time" jdbcType="TIMESTAMP" property="createTime" />
+    <result column="updater" jdbcType="VARCHAR" property="updater" />
+    <result column="update_time" jdbcType="TIMESTAMP" property="updateTime" />
+  </resultMap>
+  <sql id="Base_Column_List">
+    <!--@mbg.generated-->
+    id, process_def_key, task_def_key, node_name, is_editable, sign_enabled, sign_order,
+    sign_print_name, form_enabled, form_id, form_conf, form_fields,
+    business_table_name,
+    creator, create_time, updater, update_time
+  </sql>
+</mapper>

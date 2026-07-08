@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="cn.iocoder.yudao.module.person.dal.mysql.contractChange.PersonContractRenewalChangeTableOneMapper">
+    <resultMap id="BaseResultMap"
+               type="cn.iocoder.yudao.module.person.dal.dataobject.contractChange.PersonContractRenewalChangeTableOne">
+        <!--@mbg.generated-->
+        <!--@Table person_contract_renewal_change_table_one-->
+        <id column="id" jdbcType="BIGINT" property="id"/>
+        <result column="person_contract_renewal_change_id" jdbcType="BIGINT" property="personContractRenewalChangeId"/>
+        <result column="name" jdbcType="VARCHAR" property="name"/>
+        <result column="birthday" jdbcType="VARCHAR" property="birthday"/>
+        <result column="nationality" jdbcType="VARCHAR" property="nationality"/>
+        <result column="school" jdbcType="VARCHAR" property="school"/>
+        <result column="graduation_date" jdbcType="VARCHAR" property="graduationDate"/>
+        <result column="education" jdbcType="VARCHAR" property="education"/>
+        <result column="major" jdbcType="VARCHAR" property="major"/>
+        <result column="title" jdbcType="VARCHAR" property="title"/>
+        <result column="original_company" jdbcType="VARCHAR" property="originalCompany"/>
+        <result column="contract_type" jdbcType="VARCHAR" property="contractType"/>
+        <result column="contract_period" jdbcType="VARCHAR" property="contractPeriod"/>
+        <result column="contract_end_date" jdbcType="VARCHAR" property="contractEndDate"/>
+    </resultMap>
+    <sql id="Base_Column_List">
+        <!--@mbg.generated-->
+        id,
+        person_contract_renewal_change_id,
+        `name`,
+        birthday,
+        nationality,
+        school,
+        graduation_date,
+        education,
+        major,
+        title,
+        original_company,
+        contract_type,
+        contract_period,
+        contract_end_date
+    </sql>
+</mapper>

@@ -1,0 +1,3 @@
+org.springframework.boot.autoconfigure.EnableAutoConfiguration=\
+  cn.iocoder.yudao.module.bpm.framework.flowable.config.BpmFlowableConfiguration,\
+  cn.iocoder.yudao.module.bpm.framework.web.config.BpmWebConfiguration

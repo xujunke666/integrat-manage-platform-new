@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="cn.iocoder.yudao.module.person.dal.mysql.contractChange.PersonContractRenewalChangeTableTwoMapper">
+    <resultMap id="BaseResultMap"
+               type="cn.iocoder.yudao.module.person.dal.dataobject.contractChange.PersonContractRenewalChangeTableTwo">
+        <!--@mbg.generated-->
+        <!--@Table person_contract_renewal_change_table_two-->
+        <id column="id" jdbcType="BIGINT" property="id"/>
+        <result column="person_contract_renewal_change_id" jdbcType="BIGINT" property="personContractRenewalChangeId"/>
+        <result column="name" jdbcType="VARCHAR" property="name"/>
+        <result column="contract_change_type" jdbcType="VARCHAR" property="contractChangeType"/>
+        <result column="change_reason" jdbcType="VARCHAR" property="changeReason"/>
+        <result column="new_contract_ype" jdbcType="VARCHAR" property="newContractYpe"/>
+        <result column="new_contract_period" jdbcType="VARCHAR" property="newContractPeriod"/>
+        <result column="new_contract_start_date" jdbcType="VARCHAR" property="newContractStartDate"/>
+        <result column="new_contract_end_date" jdbcType="VARCHAR" property="newContractEndDate"/>
+    </resultMap>
+    <sql id="Base_Column_List">
+        <!--@mbg.generated-->
+        id,
+        person_contract_renewal_change_id,
+        `name`,
+        contract_change_type,
+        change_reason,
+        new_contract_ype,
+        new_contract_period,
+        new_contract_start_date,
+        new_contract_end_date
+    </sql>
+</mapper>

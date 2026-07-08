@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="cn.iocoder.yudao.module.supplier.dal.mysql.qualification.QualificationCertificateMapper">
+    <resultMap id="BaseResultMap" type="cn.iocoder.yudao.module.supplier.dal.dataobject.qualification.QualificationCertificateDO">
+        <id column="id" jdbcType="BIGINT" property="id"/>
+        <result column="supplier_id" jdbcType="BIGINT" property="supplierId"/>
+        <result column="material_category" jdbcType="VARCHAR" property="materialCategory"/>
+        <result column="is_provided" jdbcType="VARCHAR" property="isProvided"/>
+        <result column="file_name" jdbcType="VARCHAR" property="fileName"/>
+        <result column="start_date" jdbcType="VARCHAR" property="startDate"/>
+        <result column="end_date" jdbcType="VARCHAR" property="endDate"/>
+        <result column="remarks" jdbcType="LONGVARCHAR" property="remarks"/>
+        <result column="attachment_name" jdbcType="VARCHAR" property="attachmentName"/>
+        <result column="created_at" jdbcType="TIMESTAMP" property="createdAt"/>
+        <result column="updated_at" jdbcType="TIMESTAMP" property="updatedAt"/>
+    </resultMap>
+    <sql id="Base_Column_List">
+        id, supplier_id, material_category, is_provided, file_name, start_date, end_date,
+        remarks, attachment_name, created_at, updated_at
+    </sql>
+</mapper>

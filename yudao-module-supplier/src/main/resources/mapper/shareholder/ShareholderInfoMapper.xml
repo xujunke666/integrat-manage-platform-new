@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="cn.iocoder.yudao.module.supplier.dal.mysql.shareholder.ShareholderInfoMapper">
+    <resultMap id="BaseResultMap" type="cn.iocoder.yudao.module.supplier.dal.dataobject.shareholder.ShareholderInfoDO">
+        <id column="id" jdbcType="BIGINT" property="id"/>
+        <result column="supplier_id" jdbcType="BIGINT" property="supplierId"/>
+        <result column="shareholder_name" jdbcType="VARCHAR" property="shareholderName"/>
+        <result column="shareholder_type" jdbcType="VARCHAR" property="shareholderType"/>
+        <result column="shareholding_ratio" jdbcType="VARCHAR" property="shareholdingRatio"/>
+        <result column="subscribed_capital" jdbcType="VARCHAR" property="subscribedCapital"/>
+        <result column="subscription_date" jdbcType="DATE" property="subscriptionDate"/>
+        <result column="position" jdbcType="VARCHAR" property="position"/>
+        <result column="remarks" jdbcType="LONGVARCHAR" property="remarks"/>
+    </resultMap>
+    <sql id="Base_Column_List">
+        id, supplier_id, shareholder_name, shareholder_type, shareholding_ratio, subscribed_capital,
+        subscription_date, `position`, remarks
+    </sql>
+</mapper>

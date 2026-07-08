@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="cn.iocoder.yudao.module.person.dal.mysql.change.PersonEmployeeChangesMapper">
+    <resultMap id="BaseResultMap"
+               type="cn.iocoder.yudao.module.person.dal.dataobject.change.PersonEmployeeChanges">
+        <!--@mbg.generated-->
+        <!--@Table person_employee_changes-->
+        <id column="id" jdbcType="BIGINT" property="id"/>
+        <result column="person_staff_change_id" jdbcType="BIGINT" property="personStaffChangeId"/>
+        <result column="name" jdbcType="VARCHAR" property="name"/>
+        <result column="sex" jdbcType="VARCHAR" property="sex"/>
+        <result column="birthday" jdbcType="VARCHAR" property="birthday"/>
+        <result column="id_card" jdbcType="VARCHAR" property="idCard"/>
+        <result column="graduate_school" jdbcType="VARCHAR" property="graduateSchool"/>
+        <result column="graduate_data" jdbcType="VARCHAR" property="graduateData"/>
+        <result column="qualification" jdbcType="VARCHAR" property="qualification"/>
+        <result column="graduate_major" jdbcType="VARCHAR" property="graduateMajor"/>
+        <result column="professional_title" jdbcType="VARCHAR" property="professionalTitle"/>
+        <result column="type" jdbcType="VARCHAR" property="type"/>
+        <result column="salary_data" jdbcType="VARCHAR" property="salaryData"/>
+        <result column="current_dept" jdbcType="VARCHAR" property="currentDept"/>
+        <result column="old_dept" jdbcType="VARCHAR" property="oldDept"/>
+        <result column="contract_type" jdbcType="VARCHAR" property="contractType"/>
+        <result column="remark" jdbcType="LONGVARCHAR" property="remark"/>
+    </resultMap>
+    <sql id="Base_Column_List">
+        <!--@mbg.generated-->
+        id,
+        person_staff_change_id,
+        `name`,
+        sex,
+        birthday,
+        id_card,
+        graduate_school,
+        graduate_data,
+        qualification,
+        graduate_major,
+        professional_title,
+        `type`,
+        salary_data,
+        current_dept,
+        old_dept,
+        contract_type,
+        remark
+    </sql>
+</mapper>

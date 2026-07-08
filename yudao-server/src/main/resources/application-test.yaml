@@ -1,0 +1,42 @@
+server:
+  port: 48080
+#################### 数据库相关配置 ####################
+spring:
+  # 数据源配置项
+  datasource:
+    dynamic: # 多数据源配置
+      primary: master
+      datasource:
+        master:
+          url: jdbc:mysql://127.0.0.1:3306/integrat-manage-platform-new?useSSL=false&serverTimezone=Asia/Shanghai&allowPublicKeyRetrieval=true&nullCatalogMeansCurrent=true&rewriteBatchedStatements=true # MySQL Connector/J 8.X 连接的示例
+          username: jlgs
+          password: Jlgs@2025
+        #slave: # 模拟从库，可根据自己需要修改
+          #lazy: true # 开启懒加载，保证启动速度
+          #url: jdbc:mysql://127.0.0.1:3306/integrat-manage-platform?useSSL=false&serverTimezone=Asia/Shanghai&allowPublicKeyRetrieval=true&rewriteBatchedStatements=true&nullCatalogMeansCurrent=true
+          #username: jlgs
+          #password: jlgs@2025
+
+  # Redis 配置。Redisson 默认的配置足够使用，一般不需要进行调优
+  redis:
+    host: 127.0.0.1 # 地址
+    port: 6379 # 端口
+    database: 2 # 数据库索引
+ #password: Bcsd@202365511. # 密码，建议生产环境开启
+--- #################### OA相关配置 ####################
+#OA数据同步参数
+yudao:
+  oa:
+    user-name: demo
+    login-name: demo
+    password: 1
+    base-url: 1
+    shared-key: 1
+    org-code: '02000036'
+    sso-key: seeyon
+
+#sms短信配置
+sms:
+  spCode: 273217
+  appKey: 1
+  appSecret: 1
